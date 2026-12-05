@@ -271,9 +271,9 @@ def event_countdown(cookiebot, msg, chat_id, language, is_alternate_bot):
         else:
             while daysremaining < -5:
                 daysremaining += 365
-            caption = f"<b> Faltam {number_to_emojis(daysremaining)} dias para o Patas! </b>\n\n<i> {calltoaction} </i>\n🐾🍌🐾🐒🐾🍌🐾🐒🐾🍌🐾🐒🐾🍌\n\n📆 {day} a {day+3}/{month}, Sorocaba Park Hotel\n💻 Ingressos em: patas.site\n📲 Grupo do evento: @EventoPatas"
+            caption = f"<b> Faltam {number_to_emojis(daysremaining)} dias para o Patas! </b>\n\n<i> {calltoaction} </i>\n🐾🍌🐾🐒🐾🍌🐾🐒🐾🍌🐾🐒🐾🍌\n\n📆 {day} a {day+2}/{month}, Sorocaba Park Hotel\n💻 Ingressos em: eventopatas.com\n📲 Grupo do evento: @EventoPatas"
     elif msg['text'].lower().startswith('/bff'):
-        day, month, year = 31, 12, 2027
+        day, month, year = 10, 9, 2027
         calltoaction = random.choice(i18n.get("event.bff.cta", lang=language))
         pic = bloblist_bff[random.randint(0, len(bloblist_bff)-1)].generate_signed_url(datetime.timedelta(minutes=15), method='GET')
         daysremaining = (datetime.datetime(year, month, day) - datetime.datetime.now()).days + 1
@@ -282,7 +282,7 @@ def event_countdown(cookiebot, msg, chat_id, language, is_alternate_bot):
         else:
             while daysremaining < -5:
                 daysremaining += 365
-            caption = f"<b> Faltam ?? dias para a Brasil FurFest 2027 - Teorias da Conspiração </b>\n\n<i> {calltoaction} </i>\n🐾🟩🐾🟨🐾🟩🐾🟨🐾🟩🐾🟨🐾🟩\n\n📆 Data a definir\n📍 Local a definir\n💻 Site: brasilfurfest.com.br, upgrades até 1 mês antes do evento através do email reg@brasilfurfest.com.br\n📲 Grupo do evento: @brasilfurfest"
+            caption = f"<b> Faltam {number_to_emojis(daysremaining)} dias para a Brasil FurFest 2027 - Teorias da Conspiração </b>\n\n<i> {calltoaction} </i>\n🐾🟩🐾🟨🐾🟩🐾🟨🐾🟩🐾🟨🐾🟩\n\n📆 10 a 12 de Setembro\n📍 Hotel Vilage Inn All Inclusive Poços de Caldas\n💻 Site: brasilfurfest.com.br, upgrades até 1 mês antes do evento através do email reg@brasilfurfest.com.br\n📲 Grupo do evento: @brasilfurfest"
     elif msg['text'].lower().startswith('/fursmeet'):
         day, month, year = 31, 12, 2069
         calltoaction = random.choice(i18n.get("event.fursmeet.cta", lang=language))

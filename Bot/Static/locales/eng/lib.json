@@ -148,14 +148,23 @@
         "bff": {
             "name": "Brasil FurFest 2026 — Sem Tempo Irmão!",
             "cta": [
-                "A Brasil FurFest tem, entre outros objetivos, levantar fundos para caridade em prol do Projeto Social SOS Vida Pet Litoral, que ajuda protetores a manter abrigos para animais de rua na Baixada Santista",
+                "A Brasil FurFest tem, entre outros objetivos, levantar fundos para instituições de caridade.",
                 "Quem são os furries? O que é a Brasil FurFest? Descubra em youtube.com/watch?v=vuFGHSL8X34&ab_channel=BrasilFurFest",
-                "Esperamos para ver todos os furries nos parques da maravilhosa cidade de São Paulo para essa festa que será inesquecível!",
                 "Entre as atividades planejadas, temos atividades de social mixer (dinâmicas de grupo) no início do evento para que você engrene os primeiros contatos com os demais participantes no evento.",
                 "Bombom nasceu na Fantástica Fábrica de Doces com intuito de reunir os furries na Brasil FurFest para muita festa e diversão. Aliás, se a festa tiver caipirinhas melhor ainda!",
-                "Em 2026, o tempo vai dar tilt! Preparem-se para uma viagem maluca por uma linha do tempo quebrada - passado, presente e futuro colidindo em um só lugar!",
                 "Mais de mil participantes! Isso mesmo: MIL! Desde 2024, batemos um recorde histórico para o furry fandom brasileiro, e tudo graças a vocês que vieram com toda a energia e alegria que só a nossa comunidade furry sabe trazer!",
-                "O evento utiliza o ConCat, um sistema de gerenciamento de eventos usado em algumas das maiores convenções furry do mundo!"
+                "Menores de idade desacompanhados podem participar, mas devem ter autorização dos pais ou de um responsável maior de idade inscrito no evento.",
+                "Esperamos para ver todos os furries nos parques da maravilhosa cidade de Poços de Caldas para essa festa que será inesquecível!",
+                "Poços de Caldas é uma famosa estância hidromineral localizada no sul de Minas Gerais, a cerca de 165 km de Campinas, conhecida por suas águas sulfurosas com propriedades terapêuticas e por paisagens naturais deslumbrantes",
+                "M̴e̶u̴s̴ ̴p̷l̴a̵n̶o̵s̶.̵.̴.̶ ̷e̷s̵t̸ã̵o̶ ̷d̵a̵n̷d̴o̸ ̷c̷e̴r̷t̸o̴. ⚙️",
+                "Em 2027, a Brasil FurFest mergulha no universo das Teorias da Conspiração! Prepare-se para desvendar mistérios, explorar o desconhecido e deixar a imaginação correr solta entre conspirações, enigmas e segredos que desafiam a realidade.",
+                "O que é verdade? O que é ficção? Só participando para descobrir!",
+                "A verdade está lá fora… mas hoje em dia ninguém mais quer sair do hotel.",
+                "O hotel principal da convenção que estará 100% reservado para os furries conta com 208 quartos, com café da manhã, almoço, jantar e petiscos, sorvete, bebidas, drinks e até uma pizzaria!",
+                "Nosso pacote All Inclusive inclui todas as refeições, bebidas (alcoólicas e não alcoólicas) e snacks servidos nos bares e restaurantes do resort.",
+                "Eles tentaram arquivar. Tentaram me impedir de revelar as informações. Mas nenhum segredo ficará sem vir à tona. - Norok, detetive particular",
+                "O Centro Nacional de Convenções é um espaço ENORME em Poços de Caldas, anexo a DOIS dos melhores hoteis que o país tem para oferecer.",
+                "O clima de montanha de Poços de Caldas é BEM GELADINHO para usar sua fursuit, seus pontos turísticos e, claro, aquela hospitalidade mineira que faz todo mundo se sentir em casa, e MUITO pão de queijo."
             ],
             "caption": "%(headline)s\n\n%(cta_line)s\n\n%(when_line)s\n%(where_line)s\n%(links_line)s"
         },
