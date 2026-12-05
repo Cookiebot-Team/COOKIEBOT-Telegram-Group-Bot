@@ -21,8 +21,10 @@ def conversational_model_sfw(message, msg, language):
     for i in range(len(questions_list)):
         messages.append({"role": "user", "content": questions_list[i]})
         messages.append({"role": "system", "content": answers_list[i], "name": "CookieBot"})
-    if 'reply_to_message' in msg and msg['reply_to_message']['text'] not in answers_list:
+    if 'reply_to_message' in msg and 'text' in msg['reply_to_message'] and msg['reply_to_message']['text'] not in answers_list:
         messages.append({"role": "system", "content": msg['reply_to_message']['text']})
+    elif 'reply_to_message' in msg and 'caption' in msg['reply_to_message'] and msg['reply_to_message']['caption'] not in answers_list:
+        messages.append({"role": "system", "content": msg['reply_to_message']['caption']})
     reduction_msgs = {
         'eng': 'Try to reduce the answer a lot.',
         'pt': 'Tente reduzir bastante a resposta.',
